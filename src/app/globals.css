@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -68,7 +69,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 
 /* INTO THE WILD — monochrome botanical editorial */
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap');
 :root { --wild-paper:#f0f1ef; --wild-white:#f8f8f5; --wild-ink:#171a19; --wild-muted:#777d7a; --wild-line:rgba(38,43,41,.18); }
 html { background:var(--wild-paper); }
 body { background:var(--wild-paper); color:var(--wild-ink); font-family:'DM Sans',Arial,sans-serif; }
