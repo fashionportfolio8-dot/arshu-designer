@@ -3,8 +3,13 @@ import "./globals.css";
 import SmoothScroll from "@/components/SmoothScroll";
 
 export const metadata: Metadata = {
-  title: "ARSHU DESIGNER — Where Indian Craft Meets Contemporary Fashion",
-  description: "An immersive Indo-Western fashion portfolio celebrating Indian craftsmanship and contemporary silhouettes."
+  title: "ARSHU ATELIER — Into the Wild",
+  description: "An immersive luxury editorial world: a black panther in an alabaster botanical jungle, by ARSHU DESIGNER.",
+  openGraph: {
+    title: "ARSHU ATELIER — Into the Wild",
+    description: "A quiet portrait of nature, form and mystery.",
+    type: "website"
+  }
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
